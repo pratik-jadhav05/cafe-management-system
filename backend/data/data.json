@@ -1,0 +1,370 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@velvetroast.com",
+      "passwordHash": "$2b$10$U51yA2TvwHTKjVT9xK0GNev.PNo1GJ930yqNojgHYGvNDSYXaw2Jq",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "testuser",
+      "email": "user@velvetroast.com",
+      "passwordHash": "$2b$10$0wvzYO6zr2aIkHqIi4ROG.0DgVDsdUtliaiAZ9IjawML4eec2YPSu",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "username": "pratik55",
+      "email": "",
+      "passwordHash": "$2b$10$Dg6TuVZlKdIj/vYxw5pyou.KsJ65zvGeWStR2S051ZVVDmGXPY.ES",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "username": "sahil1223",
+      "email": "",
+      "passwordHash": "$2b$10$gm7TBx74kIV83y1B.AD51ejfztmPO8oLSEqVHfr3Frsj0FL6TRg3C",
+      "role": "user"
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "name": "Espresso",
+      "price": 120,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Strong, concentrated coffee"
+    },
+    {
+      "id": 2,
+      "name": "Iced Caramel Latte",
+      "price": 180,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Chilled espresso with milk and caramel"
+    },
+    {
+      "id": 3,
+      "name": "Vanilla Cold Brew",
+      "price": 190,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Slow-steeped cold brew with vanilla sweet cream"
+    },
+    {
+      "id": 4,
+      "name": "Hazelnut Cappuccino",
+      "price": 170,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Espresso with steamed milk and hazelnut syrup"
+    },
+    {
+      "id": 5,
+      "name": "Matcha Latte",
+      "price": 200,
+      "category": "Drink",
+      "image": "https://images.unsplash.com/photo-1515823662415-e0fd0d981880?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Premium grade matcha green tea with steamed milk"
+    },
+    {
+      "id": 6,
+      "name": "Affogato",
+      "price": 220,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Vanilla bean gelato drowned in hot espresso"
+    },
+    {
+      "id": 7,
+      "name": "Blueberry Muffin",
+      "price": 140,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Freshly baked muffin bursting with blueberries"
+    },
+    {
+      "id": 8,
+      "name": "Chocolate Croissant",
+      "price": 160,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1608198093002-ad4e005484ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Buttery, flaky pastry filled with dark chocolate"
+    },
+    {
+      "id": 9,
+      "name": "Almond Croissant",
+      "price": 180,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "Twice-baked croissant filled with sweet almond cream"
+    },
+    {
+      "id": 10,
+      "name": "Brownie",
+      "price": 140,
+      "category": "Food",
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "description": "food",
+      "createdAt": "2026-03-10T07:35:03.365Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "items": [
+        {
+          "id": 1,
+          "name": "Espresso",
+          "price": 120,
+          "quantity": 2
+        }
+      ],
+      "total": 240,
+      "status": "completed",
+      "order_date": "2026-03-08T14:47:38.023Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "items": [
+        {
+          "id": 7,
+          "name": "Blueberry Muffin",
+          "price": 140,
+          "quantity": 1
+        }
+      ],
+      "total": 140,
+      "status": "completed",
+      "order_date": "2026-03-09T14:47:38.024Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "items": [
+        {
+          "id": 5,
+          "name": "Matcha Latte",
+          "price": 200,
+          "quantity": 1
+        },
+        {
+          "id": 8,
+          "name": "Chocolate Croissant",
+          "price": 160,
+          "quantity": 1
+        }
+      ],
+      "total": 360,
+      "status": "completed",
+      "order_date": "2026-03-09T14:47:38.024Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "items": [
+        {
+          "id": 2,
+          "name": "Iced Caramel Latte",
+          "price": 180,
+          "category": "Drink",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Chilled espresso with milk and caramel",
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "name": "Vanilla Cold Brew",
+          "price": 190,
+          "category": "Drink",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Slow-steeped cold brew with vanilla sweet cream",
+          "quantity": 1
+        },
+        {
+          "id": 6,
+          "name": "Affogato",
+          "price": 220,
+          "category": "Food",
+          "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Vanilla bean gelato drowned in hot espresso",
+          "quantity": 1
+        }
+      ],
+      "total": 590,
+      "order_date": "2026-03-09T15:19:12.618Z",
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "items": [
+        {
+          "id": 1,
+          "name": "Espresso",
+          "price": 120,
+          "category": "Drink",
+          "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Strong, concentrated coffee",
+          "quantity": 1
+        },
+        {
+          "id": 3,
+          "name": "Vanilla Cold Brew",
+          "price": 190,
+          "category": "Drink",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Slow-steeped cold brew with vanilla sweet cream",
+          "quantity": 1
+        },
+        {
+          "id": 2,
+          "name": "Iced Caramel Latte",
+          "price": 180,
+          "category": "Drink",
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          "description": "Chilled espresso with milk and caramel",
+          "quantity": 1
+        }
+      ],
+      "total": 490,
+      "order_date": "2026-03-10T07:32:46.780Z",
+      "status": "completed"
+    }
+  ],
+  "activityLog": [
+    {
+      "id": 1773128009516,
+      "message": "Order #5 status changed to completed",
+      "timestamp": "2026-03-10T07:33:29.516Z"
+    },
+    {
+      "id": 1773128008257,
+      "message": "Order #5 status changed to preparing",
+      "timestamp": "2026-03-10T07:33:28.257Z"
+    },
+    {
+      "id": 1773127966780,
+      "message": "New order #5 placed",
+      "timestamp": "2026-03-10T07:32:46.780Z"
+    },
+    {
+      "id": 1773069721704,
+      "message": "Order #4 status changed to completed",
+      "timestamp": "2026-03-09T15:22:01.704Z"
+    },
+    {
+      "id": 1773069721185,
+      "message": "Order #4 status changed to preparing",
+      "timestamp": "2026-03-09T15:22:01.185Z"
+    },
+    {
+      "id": 1773069719782,
+      "message": "Order #3 status changed to completed",
+      "timestamp": "2026-03-09T15:21:59.782Z"
+    },
+    {
+      "id": 1773069719033,
+      "message": "Order #3 status changed to preparing",
+      "timestamp": "2026-03-09T15:21:59.033Z"
+    },
+    {
+      "id": 1773069717390,
+      "message": "Order #2 status changed to completed",
+      "timestamp": "2026-03-09T15:21:57.390Z"
+    },
+    {
+      "id": 1773069552618,
+      "message": "New order #4 placed",
+      "timestamp": "2026-03-09T15:19:12.619Z"
+    },
+    {
+      "id": 1,
+      "message": "Seeded initial system data",
+      "timestamp": "2026-03-09T14:47:38.024Z"
+    },
+    {
+      "id": 2,
+      "message": "Order #3 status changed to pending",
+      "timestamp": "2026-03-09T14:47:38.024Z"
+    },
+    {
+      "id": 3,
+      "message": "Order #2 status changed to preparing",
+      "timestamp": "2026-03-09T14:47:38.024Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1773128009517,
+      "message": "Order #5 is now completed",
+      "read": false,
+      "timestamp": "2026-03-10T07:33:29.517Z"
+    },
+    {
+      "id": 1773128008257,
+      "message": "Order #5 is now preparing",
+      "read": false,
+      "timestamp": "2026-03-10T07:33:28.257Z"
+    },
+    {
+      "id": 1773127966780,
+      "message": "Order #5 received",
+      "read": false,
+      "timestamp": "2026-03-10T07:32:46.780Z"
+    },
+    {
+      "id": 1773069721704,
+      "message": "Order #4 is now completed",
+      "read": false,
+      "timestamp": "2026-03-09T15:22:01.704Z"
+    },
+    {
+      "id": 1773069721185,
+      "message": "Order #4 is now preparing",
+      "read": false,
+      "timestamp": "2026-03-09T15:22:01.185Z"
+    },
+    {
+      "id": 1773069719783,
+      "message": "Order #3 is now completed",
+      "read": false,
+      "timestamp": "2026-03-09T15:21:59.783Z"
+    },
+    {
+      "id": 1773069719033,
+      "message": "Order #3 is now preparing",
+      "read": false,
+      "timestamp": "2026-03-09T15:21:59.033Z"
+    },
+    {
+      "id": 1773069717390,
+      "message": "Order #2 is now completed",
+      "read": false,
+      "timestamp": "2026-03-09T15:21:57.390Z"
+    },
+    {
+      "id": 1773069552619,
+      "message": "Order #4 received",
+      "read": false,
+      "timestamp": "2026-03-09T15:19:12.619Z"
+    },
+    {
+      "id": 1,
+      "message": "Order #3 is now pending",
+      "read": false,
+      "timestamp": "2026-03-09T14:47:38.024Z"
+    },
+    {
+      "id": 2,
+      "message": "Order #2 is now preparing",
+      "read": false,
+      "timestamp": "2026-03-09T14:47:38.024Z"
+    }
+  ]
+}
